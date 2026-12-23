@@ -1,0 +1,1 @@
+Builds a Neovim winbar breadcrumb and bookmark export from environment variables, capping output rows and formatting entries as a markdown table.
